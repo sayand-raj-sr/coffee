@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tailwind website</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Kings&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+  
+</head>
+
+<body>
+  
+
+  <nav class="flex items-center justify-between px-6 py-4 shadow-sm bg-white">
+    <!-- Logo -->
+    <div class="flex-shrink-0">
+      <img
+        src="https://png.pngtree.com/recommend-works/png-clipart/20240712/ourmid/pngtree-premium-quality-coffee-signboard-png-image_13064442.png"
+        alt="coffe" class="h-13 ml-20" />
+
+    </div>
+
+    <!-- Nav Links -->
+    <ul class="hidden md:flex space-x-10 font-semibold text-gray-700">
+      <li><a href="#" class="hover:text-green-700">Home</a></li>
+      <li><a href="#" class="hover:text-green-700">Menu</a></li>
+      <li><a href="#" class="hover:text-green-700">About As</a></li>
+      <li><a href="#" class="hover:text-green-700">Location</a></li>
+      <li><a href="#" class="hover:text-green-700">News</a></li>
+      <li>
+        <a href="#" class="relative   hover:text-green-900">
+          Corporate Gifting
+        </a>
+      </li>
+    </ul>
+
+    <!-- Right side: Search, Profile -->
+    <div class="flex items-center space-x-4">
+      <!-- Search -->
+      <div class="relative text-gray-500">
+        <svg xmlns="http://www.w3.org/2000/svg"
+          class="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 pointer-events-none" fill="none" viewBox="0 0 24 24"
+          stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103 10.5a7.5 7.5 0 0013.65 6.15z" />
+        </svg>
+        <input type="text" placeholder="Looking for something specific?"
+          class="search-input pl-10 pr-4 py-2 rounded-full border border-gray-300 focus:border-green-600 focus:ring-1 focus:ring-green-600 text-sm transition duration-200" />
+      </div>
+
+      <!-- Profile dropdown - CSS only -->
+      <div class="relative group">
+        <button aria-haspopup="true" class="text-3xl text-gray-600 hover:text-green-700 focus:outline-none">
+          <i class="fas fa-user-circle"></i>
+        </button>
+        <div
+          class="dropdown-content absolute right-0 mt-2 w-40 bg-white border border-gray-200 rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible focus-within:opacity-100 focus-within:visible transition-opacity duration-200"
+          tabindex="0">
+          <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-green-100">Account</a>
+          <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-green-100">Orders</a>
+          <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-green-100">Settings</a>
+          <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-green-100">Logout</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <section class="bg-green-900  h-200 bg-center bg-cover bg-fixed p-40 ">
+    <h1 class="text-7xl text-center font-medium text-amber-100 font-extrabold animate-pulse">Life Begins <br> After Coffee</h1><br>
+    <p class="text-justify mx-10 ml-100 text-amber-100">Because great coffee is the start of something even greater.</p>
+    <br>
+    <button type="button"
+      class=" border border-amber-100 hover:bg-amber-100 focus:ring-4 focus:outline-none focus:ring-gray-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2 dark:border-amber-100 dark:text-amber-100 dark:hover:text-green-900 dark:hover:bg-amber-100 dark:focus:ring-amber-100 ml-115">Explore
+      Menu</button>
+    <button type="button"
+      class=" border border-amber-100 hover:bg-amber-100 focus:ring-4 focus:outline-none focus:ring-gray-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2 dark:border-amber-100 dark:text-amber-100 dark:hover:text-green-900 dark:hover:bg-amber-100 dark:focus:ring-amber-100">Our
+      Location</button><br><br><br>
+   >
+
+    <div class="flex flex-col md:flex-row justify-center  gap-30 h-200">
+
+     
+      <div class="flex flex-col items-center">
+        <img
+          src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fcd4c56b860fe106f68269_Black%20Coffee.avif"
+          alt="Black Coffee" class="w-42 h-65 mt-12">
+      </div>
+
+     
+      <div class="flex flex-col items-center ">
+        <img src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fcd4c5a407d033860da151_Espresso.avif"
+          alt="Espresso" class="w-52 h-84  ">
+      </div>
+
+      
+      <div class="flex flex-col items-center ">
+        <img src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fcd4c5977f8055b117d3fa_Cold%20Brew.avif"
+          alt="Cold Brew" class="w-42 h-67 mt-12">
+      </div>
+
+    </div>
+  </section>
+  <section class="bg-stone-100 "><br>
+    <h1 class="text-7xl text-center font-medium text-green-900 font-extrabold">Find and Get <br> What You Love</h1><br>
+    <div class="flex justify-center gap-8  p-8  bg-stone-100">
+      <!-- Coffee Icon -->
+      <div
+        class="w-58 h-58 rounded-full bg-green-900 flex flex-col items-center justify-center text-white hover:scale-110 hover:rotate-3 transition-transform duration-500 shadow-md hover:shadow-xl cursor-pointer">
+        <img
+          src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fce915822fd2280e71c105_Black%20Coffee.avif"
+          alt="Black Coffee" class="w-55 h-auto mt-15">
+        <h4 class="mt-13 text-green-900 font-extrabold text-2xl">Coffee</h4>
+      </div>
+
+      <!-- Cold Drinks Icon -->
+      <div
+        class="w-58 h-58 rounded-full bg-green-900 flex flex-col items-center justify-center text-white hover:scale-110 hover:-rotate-3 transition-transform duration-500 shadow-md hover:shadow-xl cursor-pointer">
+        <img
+          src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fce92633545aae0dbbf527_Virgin%20Mojito.avif"
+          alt="Virgin Mojito" class="w-55 h-auto mt-15">
+        <h4 class="mt-13 text-green-900  font-extrabold text-2xl">Cold Drinks</h4>
+      </div>
+
+      <!-- Bakery Icon -->
+      <div
+        class="w-58 h-58 rounded-full bg-green-900 flex flex-col items-center justify-center text-white hover:scale-110 hover:rotate-1 transition-transform duration-500 shadow-md hover:shadow-xl cursor-pointer">
+        <img src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fce93b81d27502589462e9_Package.avif"
+          alt="Brownies" class="w-55 h-auto mt-12">
+        <h4 class="mt-13 text-green-900 font-extrabold text-2xl">Bakery</h4>
+      </div>
+    </div>
+  </section>
+  <section class="bg-neutral-100 "><br><br><br>
+    <div>
+      <h1 class="text-7xl text-center font-medium text-green-900 font-extrabold">Loved by Locals</h1><br>
+      <p class="text-justify mx-19 ml-138 text-green-900">Local go-to’s everyone loves — handpicked and always fresh.
+      </p><br>
+    </div>
+    <div class="bg-green-100 min-h-screen flex flex-col items-center justify-center p-8 space-y-8">
+
+      <!-- Drink Menu Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-30">
+
+        <!-- Cappuccino -->
+        <div class="bg-green-900 rounded-lg shadow-md p-4 text-center ">
+          <img
+            src="https://cdn.prod.website-files.com/67fcfead5089856eab1c644d/67fd0074a442e06fe8ff1625_Cappuccino.avif"
+            alt="Cappuccino" class="mx-auto w-60 h-auto mb-2" />
+          <h3 class="text-lg font-semibold text-amber-100">Cappuccino</h3>
+          <p class="text-sm text-amber-100">$5.25</p>
+        </div>
+
+        <!-- Bubble Tea -->
+        <div class="bg-green-900 rounded-lg shadow-md p-4 text-center">
+          <img
+            src="https://cdn.prod.website-files.com/67fcfead5089856eab1c644d/67fd034379940dd014d85cb4_Bubble%20Tea.avif"
+            alt="Bubble Tea" class="mx-auto w-60 h-auto mb-2" />
+          <h3 class="text-lg font-semibold text-amber-100">Bubble Tea</h3>
+          <p class="text-sm text-amber-100">$6.75</p>
+        </div>
+
+        <!-- Iced Tea -->
+        <div class="bg-green-900 rounded-lg shadow-md p-4 text-center">
+          <img
+            src="https://cdn.prod.website-files.com/67fcfead5089856eab1c644d/67fd03d917528c381b23700c_Iced%20Tea.avif"
+            alt="Iced Tea" class="mx-auto w-60 h-auto mb-2" />
+          <h3 class="text-lg font-semibold text-amber-100">Iced Tea</h3>
+          <p class="text-sm text-amber-100">$4.35</p>
+        </div>
+
+        <!-- Cold Brew (New) -->
+        <div class="bg-green-900 rounded-lg shadow-md p-4 text-center relative">
+          <img
+            src="https://cdn.prod.website-files.com/67fcfead5089856eab1c644d/67fd01b440397f6137e3f9b9_Cold%20Brew.avif"
+            alt="Cold Brew" class="mx-auto w-60 h-auto mb-2" />
+          <h3 class="text-lg font-semibold text-amber-100">Cold Brew</h3>
+          <p class="text-sm text-amber-100">$6.75</p>
+          <span class="absolute top-2 right-2 bg-amber-100 text-gray-900 text-xs px-2 py-1 rounded-full">New</span>
+        </div>
+
+      </div><br><br>
+
+      <!-- Explore Menu Button -->
+      <button class="bg-green-700 text-white px-6 py-2 rounded-full hover:bg-green-800 transition-colors duration-300">
+        Explore Menu
+      </button>
+
+    </div>
+  </section>
+  <section class="bg-amber-100 h-200">
+    <div class="flex">
+      <div class="w-1/2">
+        <h1 class=" text-7xl font-medium my-5 text-green-900 mt-25 ml-10">Good Vibes. <br> Great Coffee.</h1>
+        <p class="ml-10 text-green-900">At Brewhaus, we serve great coffee and fresh pastries with care <br> and
+          passion, creating a warm, cozy space that feels like home.</p><br>
+        <div class=" mt-16  ">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 text-center">
+
+            <div class="flex flex-col items-center">
+              <div class="w-20 h-20 rounded-full bg-green-900 flex items-center justify-center overflow-hidden ml-5">
+                <img
+                  src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fd10710404116158178ef2_Sweat%20Waterdrop.svg"
+                  alt="Coffee Beans" class="w-10 h-10 object-contain" />
+              </div>
+              <p class="mt-3 text-green-900 font-medium ml-5">Great Coffee,<br> Tasty Sips</p>
+            </div>
+
+
+            <div class="flex flex-col items-center">
+              <div class="w-20 h-20 rounded-full bg-green-900 flex items-center justify-center overflow-hidden mr-60">
+                <img
+                  src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fd1071d296363b2ce9ef78_Heart.svg"
+                  alt="Heart" class="w-10 h-10 object-contain" />
+              </div>
+              <p class="mt-3 text-green-900 font-medium mr-60">Warm, Cozy Atmosphere</p>
+            </div>
+
+
+            <div class="flex flex-col items-center">
+              <div class="w-20 h-20 rounded-full bg-green-900 flex items-center justify-center overflow-hidden">
+                <img
+                  src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fd1071d296363b2ce9ef6e_Smile.svg"
+                  alt="Smiley Face" class="w-10 h-10 object-contain" />
+              </div>
+              <p class="mt-3 text-green-900 font-medium">Speedy Service <br> with a Smile</p>
+            </div>
+
+
+            <div class="flex flex-col items-center">
+              <div class="w-20 h-20 rounded-full bg-green-900 flex items-center justify-center overflow-hidden mr-60">
+                <img src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fd107167e1523f7eb5a9da_Home.svg"
+                  alt="House" class="w-10 h-10 object-contain" />
+              </div>
+              <p class="mt-3 text-green-900 font-medium mr-60">Local & Sustainable</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <div class="grid grid-flow-col grid-rows-3 gap-4">
+        <div class="row-span-3 ...">
+          <img
+            src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fd11bfc82841763bc93a7b_medium-shot-barista-with-mask-preparing-coffee.avif"
+            alt="" class="mt-25 w-80 h-160 rounded-lg"><span>
+
+        </div>
+        <div class="col-span-2 ...">
+          <img
+            src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fd11bf98dbe39dd2a370be_interior-shot-cafe-with-chairs-near-bar-with-wooden-tables.avif"
+            alt="" class="w-80 h-75 mt-25 rounded-lg"></span>
+
+        </div>
+        <div class="col-span-2 row-span-2 ...">
+          <img
+            src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fd11fedcb344bd7472203b_white-ceramic-teacup-brown-surface.avif"
+            alt="" class="w-80 h-80  rounded-lg"></span>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-amber-100 py-12">
+    <h1 class="text-4xl md:text-6xl text-center font-extrabold text-green-900 mb-10">
+      What People <br class="hidden md:block"> Love About Us
+    </h1>
+
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4">
+
+      <!-- Testimonial 1 -->
+      <div class="bg-white shadow-md p-4 rounded h-80">
+        <p class="italic">Brewhaus has spoiled other coffee shops for me – in the best way. Great espresso, fresh
+          pastries, and a team that makes you feel like a regular from day one.</p>
+        <p class="mt-2 font-semibold">Patrick M. - Espresso lover</p>
+      </div>
+
+      <!-- Coffee Image 1 -->
+      <div>
+        <img
+          src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fd1684d296363b2cefd962_milk-pouring-into-glass-with-coffee.avif"
+          alt="Iced coffee pour" class="rounded shadow-md w-full  object-cover h-80">
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="bg-white shadow-md p-4 rounded h-80">
+        <p class="italic">"Always a warm, welcoming vibe — perfect for a quick coffee or a quiet read. The banana bread?
+          Totally addictive."</p>
+        <p class="mt-2 font-semibold">Sofia R. - Coffee fan</p>
+      </div>
+
+      <!-- Coffee Image 2 -->
+      <div>
+        <img
+          src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fd1685088c8a7f976184b8_human-hand-pouring-milk-into-black-coffee-cafeteria.avif"
+          alt="Espresso pour" class="rounded shadow-md w-full h-80 object-cover">
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="bg-white shadow-md p-4 rounded h-80">
+        <p class="italic">"I stop by every morning before work, and it’s the best part of my day. The iced latte is my
+          go-to, but I’ve honestly never had a bad drink here. Everything tastes handcrafted and full of care."</p>
+        <p class="mt-2 font-semibold">Jordan T. - Iced latte addict</p>
+      </div>
+
+      <!-- Coffee Image 3 -->
+      <div>
+        <img
+          src="https://cdn.prod.website-files.com/67fcb54501dc826cf4f8bfe9/67fd168562e9f90985dc66ef_female-barista-with-apron-decorating-coffee-glass-with-milk.avif"
+          alt="Latte art" class="rounded shadow-md w-full h-80 object-cover">
+      </div>
+    </div>
+
+    <!-- Button -->
+    <div class="flex justify-center mt-10">
+      <button type="button"
+        class="border border-green-900 hover:bg-green-900 hover:text-amber-100 transition-all focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-full text-sm px-6 py-2 text-green-900">
+        Our Location
+      </button>
+    </div>
+  </section>
+
+  <section class="bg-green-900"><br><br>
+    <h1 class="text-7xl text-center font-medium text-amber-100 font-extrabold ">Nearby Cafes</h1><br>
+    <p class="text-justify mx-19 ml-138 text-amber-100">Find a Brewhaus nearby and stop in for your favorite drink.</p>
+    <br>
+    <div class="flex">
+      <div class="w-1/2 ml-20">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d251479.4974783202!2d76.13730663797298!3d9.986500065041673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080d514abec6bf%3A0xbd582caa5844192!2sKochi%2C%20Kerala!5e0!3m2!1sen!2sin!4v1755363446946!5m2!1sen!2sin"
+          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="w-1/2">
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-amber-100 border-2 rounded-2xl w-70">
+            <p class="text-green-900 text-center">kakkanad,earnakulam,<br> kerala <br>
+              Open daily: 7AM – 7PM</p><br>
+            <button type="button"
+              class=" border border-green-900 hover:bg-green-900 focus:ring-4 focus:outline-none focus:ring-gray-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2 dark:border-green-900 dark:text-green-900 dark:hover:text-amber-100 dark:hover:bg-green-900 dark:focus:ring-green-900 ml-17">Explore
+              Menu</button>
+
+          </div>
+          <div class="bg-amber-100 border-2 rounded-2xl w-70">
+            <p class="text-green-900 text-center">kakkanad,earnakulam,<br> kerala <br>
+              Open daily: 7AM – 7PM</p><br>
+            <button type="button"
+              class=" border border-green-900 hover:bg-green-900 focus:ring-4 focus:outline-none focus:ring-gray-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2 dark:border-green-900 dark:text-green-900 dark:hover:text-amber-100 dark:hover:bg-green-900 dark:focus:ring-green-900 ml-17">Explore
+              Menu</button>
+
+          </div>
+          <div class="bg-amber-100 border-2 rounded-2xl w-70">
+            <p class="text-green-900 text-center">kakkanad,earnakulam,<br> kerala <br>
+              Open daily: 7AM – 7PM</p><br>
+            <button type="button"
+              class=" border border-green-900 hover:bg-green-900 focus:ring-4 focus:outline-none focus:ring-gray-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2 dark:border-green-900 dark:text-green-900 dark:hover:text-amber-100 dark:hover:bg-green-900 dark:focus:ring-green-900 ml-17">Explore
+              Menu</button>
+
+          </div>
+          <div class="bg-amber-100 border-2 rounded-2xl w-70">
+            <p class="text-green-900 text-center">kakkanad,earnakulam,<br> kerala <br>
+              Open daily: 7AM – 7PM</p><br>
+            <button type="button"
+              class=" border border-green-900 hover:bg-green-900 focus:ring-4 focus:outline-none focus:ring-gray-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2 dark:border-green-900 dark:text-green-900 dark:hover:text-amber-100 dark:hover:bg-green-900 dark:focus:ring-green-900 ml-17">Explore
+              Menu</button>
+
+          </div>
+        </div>
+      </div>
+
+  </section>
+  <div class="bg-green-900"> <br>
+    <h1 class="text-4xl text-center font-medium text-amber-100 font-extrabold ">Need Help?</h1><br>
+    <div class="flex flex-row ml-50 gap-4">
+      <div class="basis-3xs border-2 rounded-2xl border-amber-100">
+        <p class="text-xl text-amber-100 text-center">General Inquiries</p>
+        <p class="text-2xl text-amber-100 text-center">9123465456</p>
+      </div>
+      <div class="basis-3xs border-2 rounded-2xl border-amber-100">
+        <p class="text-xl text-amber-100 text-center">Customer Support</p>
+        <p class="text-2xl text-amber-100 text-center">9123465456</p>
+      </div>
+      <div class="basis-3xs border-2 rounded-2xl border-amber-100">
+        <p class="text-xl text-amber-100 text-center">General Email</p>
+        <p class="text-2xl text-amber-100 text-center">general@gmail.com</p>
+      </div>
+      <div class="basis-3xs border-2 rounded-2xl border-amber-100">
+        <p class="text-xl text-amber-100 text-center">Support Email</p>
+        <p class="text-2xl text-amber-100 text-center">support@gmail.com</p>
+      </div>
+    </div><br><br><br>
+
+  </div>
+
+  <section><br><br>
+    <h1 class="text-7xl  font-medium text-green-900 font-extrabold  ml-30">What’s New at <br> Our Coffee Shop</h1>
+    <br><br>
+    <div class="flex flex-row gap-10 ml-30">
+      <div class="basis-4xs ">
+        <img src="https://cdn9.dissolve.com/p/D2012_136_043/D2012_136_043_1200.jpg" alt=""
+          class="h-70 w-100 rounded-2xl">
+        <p class="text-lg text-green-900">Celebrate the Season with Our <br> New Spring Drink Specials Today</p>
+      </div>
+      <div class="basis-4xs ">
+        <img
+          src="https://cdn.prod.website-files.com/67fcfead5089856eab1c644d/67fd2bb8c052eb4377b88f96_coffee-shop-small-business.avif"
+          alt="" class="h-70 w-100 rounded-2xl">
+        <p class="text-lg text-green-900">Our New Brewhaus Flushing Location <br> Is Now Officially Open</p>
+      </div>
+      <div class="basis-4xs ">
+        <img
+          src="https://img.freepik.com/premium-photo/side-view-person-pouring-black-tea-from-white-ceramic-teapot-into-armudu-glass_839035-108993.jpg"
+          alt="" class="h-70 w-100 rounded-2xl">
+        <p class="text-lg text-green-900">Introducing Our Exciting New <br> Loyalty Program for Coffee Lovers</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <section class="max-w-6xl mx-auto my-20 px-6 md:px-12 lg:px-20">
+      <div
+        class="bg-gradient-to-br from-green-900 via-green-800 to-green-700 rounded-3xl shadow-2xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+        <!-- Left: Form -->
+        <div class="p-10 md:p-16 text-white relative">
+          <h2 class="text-5xl font-extrabold mb-6 relative inline-block">
+            Order Your Coffee
+            <span class="absolute left-0 bottom-0  h-1 bg-yellow-400 rounded-full"></span>
+          </h2>
+          <p class="mb-12 text-yellow-200 text-lg leading-relaxed max-w-lg">
+            Customize your brew and enjoy freshly made coffee delivered to your doorstep.
+          </p>
+
+          <form class="space-y-8" novalidate>
+            <!-- Name -->
+            <div class="relative">
+              <input type="text" id="name" name="name" placeholder=" " required
+                class="peer w-full rounded-xl bg-green-900 bg-opacity-70 px-5 py-4 text-yellow-100 font-semibold focus:outline-none focus:ring-4 focus:ring-yellow-400 transition" />
+              <label for="name"
+                class="absolute left-5 top-4 text-yellow-300 text-sm font-medium transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-yellow-400 peer-focus:top-1 peer-focus:text-sm peer-focus:text-yellow-300 pointer-events-none">
+                Full Name
+              </label>
+              <div
+                class="absolute bottom-0 left-5 right-5 h-0.5 bg-yellow-400 rounded-full scale-x-0 origin-left peer-focus:scale-x-100 transition-transform duration-300">
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="relative">
+              <input type="email" id="email" name="email" placeholder=" " required
+                class="peer w-full rounded-xl bg-green-900 bg-opacity-70 px-5 py-4 text-yellow-100 font-semibold focus:outline-none focus:ring-4 focus:ring-yellow-400 transition" />
+              <label for="email"
+                class="absolute left-5 top-4 text-yellow-300 text-sm font-medium transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-yellow-400 peer-focus:top-1 peer-focus:text-sm peer-focus:text-yellow-300 pointer-events-none">
+                Email Address
+              </label>
+              <div
+                class="absolute bottom-0 left-5 right-5 h-0.5 bg-yellow-400 rounded-full scale-x-0 origin-left peer-focus:scale-x-100 transition-transform duration-300">
+              </div>
+            </div>
+
+            <!-- Coffee Type -->
+            <div class="relative">
+              <select id="coffee-type" name="coffee-type" required
+                class="peer w-full rounded-xl bg-green-900 bg-opacity-70 px-5 py-4 text-yellow-100 font-semibold focus:outline-none focus:ring-4 focus:ring-yellow-400 transition appearance-none">
+                <option value="" disabled selected hidden></option>
+                <option value="espresso">Espresso</option>
+                <option value="latte">Latte</option>
+                <option value="cappuccino">Cappuccino</option>
+                <option value="americano">Americano</option>
+                <option value="mocha">Mocha</option>
+              </select>
+              <label for="coffee-type"
+                class="absolute left-5 top-4 text-yellow-300 text-sm font-medium transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-yellow-400 peer-focus:top-1 peer-focus:text-sm peer-focus:text-yellow-300 pointer-events-none">
+                Select Coffee Type
+              </label>
+              <div
+                class="absolute bottom-0 left-5 right-5 h-0.5 bg-yellow-400 rounded-full scale-x-0 origin-left peer-focus:scale-x-100 transition-transform duration-300">
+              </div>
+              <svg class="pointer-events-none absolute right-5 top-1/2 -translate-y-1/2 h-5 w-5 text-yellow-400"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                viewBox="0 0 24 24" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+
+            <!-- Quantity -->
+            <div class="relative">
+              <input type="number" id="quantity" name="quantity" min="1" value="1" placeholder=" " required
+                class="peer w-full rounded-xl bg-green-900 bg-opacity-70 px-5 py-4 text-yellow-100 font-semibold focus:outline-none focus:ring-4 focus:ring-yellow-400 transition" />
+              <label for="quantity"
+                class="absolute left-5 top-4 text-yellow-300 text-sm font-medium transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-yellow-400 peer-focus:top-1 peer-focus:text-sm peer-focus:text-yellow-300 pointer-events-none">
+                Quantity
+              </label>
+              <div
+                class="absolute bottom-0 left-5 right-5 h-0.5 bg-yellow-400 rounded-full scale-x-0 origin-left peer-focus:scale-x-100 transition-transform duration-300">
+              </div>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit"
+              class="w-full rounded-3xl bg-yellow-400 py-4 font-extrabold text-green-900 text-lg shadow-lg hover:shadow-yellow-500/80 transition transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-yellow-300">
+              Place Your Order
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Image -->
+        <div class="relative hidden md:block">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80"
+            alt="Coffee cup" class="object-cover h-full w-full brightness-90" />
+          <div class="absolute inset-0 bg-gradient-to-t from-green-900/80 via-transparent to-green-900/90"></div>
+        </div>
+      </div>
+    </section>
+
+  </section>
+<footer class="bg-green-900 text-green-100 py-12 px-8">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-10">
+    
+    <div class="flex flex-col gap-3">
+      <div class="flex items-center gap-3 mb-2">
+        <img src="https://png.pngtree.com/png-vector/20240827/ourlarge/pngtree-coffee-splash-with-beans-and-cup-illustration-digital-clipart-for-commercial-png-image_13639523.png" alt="Coffee logo" class="h-10 w-10 rounded-full" />
+        <span class="font-bold text-2xl">Coffee</span>
+      </div>
+      <p class="text-green-300 max-w-sm">Brew the best moments with every cup of Coffee.</p>
+    </div>
+
+    
+    <div class="flex gap-16">
+      <div>
+        <h3 class="text-green-300 font-semibold mb-3 uppercase tracking-wide">Resources</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-green-200 transition">Flowbite</a></li>
+          <li><a href="#" class="hover:text-green-200 transition">Tailwind CSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-green-300 font-semibold mb-3 uppercase tracking-wide">Follow Us</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-green-200 transition">GitHub</a></li>
+          <li><a href="#" class="hover:text-green-200 transition">Discord</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-green-300 font-semibold mb-3 uppercase tracking-wide">Legal</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-green-200 transition">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-green-200 transition">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+
+</footer>
+
+</body>
+
+</html>
